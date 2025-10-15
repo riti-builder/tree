@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "rust-implementations/bst",
+    "rust-implementations/btree", 
+    "rust-implementations/trie",
+    "rust-implementations/lsm_tree",
+    "rust-implementations/projects/kv_store",
+    "rust-implementations/projects/http_router",
+]
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+clap = { version = "4.0", features = ["derive"] }
+criterion = "0.5"
